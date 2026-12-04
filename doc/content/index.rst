@@ -11,7 +11,7 @@ Sacrifice to Sphinx
 
 Description
 ===========
-The package HideShowForAgentTicketCompose enables the usage of hiding and showing dynamic fields via ACLs in AgentTicketCompose.
+Enables the usage of hiding and showing dynamic fields via ACLs in ticket compose screen of agent interface.
 
 System requirements
 ===================

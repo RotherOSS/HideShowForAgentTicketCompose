@@ -25,7 +25,7 @@ msgid "Description"
 msgstr ""
 
 #: ../../content/index.rst:24
-msgid "The package HideShowForAgentTicketCompose enables the usage of hiding and showing dynamic fields via ACLs in AgentTicketCompose."
+msgid "Enables the usage of hiding and showing dynamic fields via ACLs in ticket compose screen of agent interface."
 msgstr ""
 
 #: ../../content/index.rst:27
